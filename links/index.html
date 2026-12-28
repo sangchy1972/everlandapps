@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Her Bible — Daily KJV Bible, Prayer &amp; Sisterhood</title>
+  <meta name="description" content="A quiet KJV Bible &amp; prayer companion made for women. Morning &amp; evening prayers, 100+ reading plans, Night Sanctuary sleep Psalms, and our private prayer sisterhood.">
+  <meta name="theme-color" content="#FBF7F6">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Her Bible — Quiet Scripture &amp; Prayer for Women">
+  <meta property="og:description" content="Complete KJV Holy Bible 100% offline, guided morning &amp; evening prayers, Night Sanctuary sleep Psalms, and our women's prayer sisterhood.">
+  <meta property="og:url" content="https://everlandapps.com/links">
+  <meta property="og:image" content="https://everlandapps.com/links/og-herbible.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="./herbible-icon.png">
+  <link rel="apple-touch-icon" href="./herbible-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Lora:wght@600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #FBF7F6;
+      --surface-white: #FFFFFF;
+      --surface-warm: #F2EAE8;
+      --surface-dark: #1C1924;
+      --ink: #1E1B2E;
+      --ink-sub: rgba(30, 27, 46, 0.56);
+      --rose: #E63F69;
+      --rose-hover: #D3325B;
+      --rose-wash: rgba(230, 63, 105, 0.10);
+      --lav: #866BC0;
+      --radius-card: 14px;
+      --radius-btn: 12px;
+      --radius-img: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 44px 20px 64px;
+    }
+
+    /* Header */
+    .hero {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .app-icon-wrap {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 18px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: var(--rose);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .app-icon-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .app-icon-fallback {
+      font-family: "Lora", Georgia, serif;
+      font-weight: 600;
+      font-size: 24px;
+      color: #FFF7D6;
+      letter-spacing: 0.04em;
+    }
+
+    .kicker {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--rose);
+      margin: 0 0 8px;
+    }
+
+    h1 {
+      font-family: "Lora", Georgia, serif;
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 1.22;
+      letter-spacing: -0.01em;
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+
+    .lead {
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--ink-sub);
+      margin: 0 auto;
+      max-width: 400px;
+    }
+
+    /* Download Card */
+    .download-card {
+      background: var(--surface-white);
+      border-radius: var(--radius-card);
+      padding: 22px 20px;
+      margin-bottom: 24px;
+    }
+
+    .section-label {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--ink-sub);
+      margin: 0 0 14px;
+    }
+
+    .store-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .store-stack.desktop-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      min-height: 54px;
+      padding: 14px 18px;
+      border-radius: var(--radius-btn);
+      font-family: "Lato", sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 160ms ease, transform 120ms ease;
+    }
+
+    .btn:active {
+      transform: scale(0.985);
+    }
+
+    .btn-primary {
+      background: var(--rose);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--rose-hover);
+    }
+
+    .btn-dark {
+      background: var(--surface-dark);
+      color: #FFFFFF;
+    }
+
+    .btn-dark:hover {
+      background: #2B2736;
+    }
+
+    .btn-secondary {
+      background: var(--surface-warm);
+      color: var(--ink);
+    }
+
+    .btn-secondary:hover {
+      background: #E9DFDC;
+    }
+
+    .btn svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+
+    .store-note {
+      margin: 14px 0 0;
+      text-align: center;
+      font-size: 14px;
+      color: var(--ink-sub);
+    }
+
+    /* Feature Strip */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .pillar {
+      background: var(--surface-warm);
+      border-radius: var(--radius-img);
+      padding: 14px 12px;
+      text-align: center;
+    }
+
+    .pillar-num {
+      font-family: "Lora", Georgia, serif;
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 1.2;
+      color: var(--ink);
+      margin: 0 0 4px;
+    }
+
+    .pillar-label {
+      font-size: 14px;
+      line-height: 1.3;
+      color: var(--ink-sub);
+      margin: 0;
+    }
+
+    /* Community Links */
+    .community-block {
+      margin-bottom: 28px;
+    }
+
+    .community-heading {
+      font-family: "Lora", Georgia, serif;
+      font-weight: 600;
+      font-size: 20px;
+      margin: 0 0 14px;
+      color: var(--ink);
+    }
+
+    .link-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 18px;
+      border-radius: var(--radius-card);
+      background: var(--surface-white);
+      color: var(--ink);
+      text-decoration: none;
+      transition: background-color 160ms ease, transform 120ms ease;
+    }
+
+    .link-card:hover {
+      background: var(--surface-warm);
+    }
+
+    .link-card:active {
+      transform: scale(0.99);
+    }
+
+    .link-card.featured {
+      background: var(--surface-dark);
+      color: #FFFFFF;
+    }
+
+    .link-card.featured:hover {
+      background: #282433;
+    }
+
+    .link-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-img);
+      background: var(--surface-warm);
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .link-card.featured .link-icon {
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+    }
+
+    .link-icon svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .link-copy {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .link-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin: 0 0 2px;
+    }
+
+    .link-meta {
+      font-size: 14px;
+      line-height: 1.4;
+      color: var(--ink-sub);
+      margin: 0;
+    }
+
+    .link-card.featured .link-meta {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .link-arrow {
+      color: var(--ink-sub);
+      flex-shrink: 0;
+    }
+
+    .link-card.featured .link-arrow {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Editorial Verse Footer */
+    .verse-card {
+      background: var(--surface-warm);
+      border-radius: var(--radius-card);
+      padding: 26px 24px;
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .verse-text {
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: 20px;
+      line-height: 1.5;
+      color: var(--ink);
+      margin: 0 0 10px;
+    }
+
+    .verse-ref {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-sub);
+      margin: 0;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 14px;
+      color: var(--ink-sub);
+    }
+
+    footer a {
+      color: var(--ink-sub);
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer a:hover {
+      color: var(--rose);
+    }
+
+    .footer-brand {
+      margin-top: 10px;
+      font-size: 14px;
+      color: rgba(30, 27, 46, 0.42);
+    }
+
+    @media (max-width: 440px) {
+      main {
+        padding: 32px 16px 52px;
+      }
+      h1 {
+        font-size: 28px;
+      }
+      .store-stack.desktop-grid {
+        grid-template-columns: 1fr;
+      }
+      .pillars {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+      .pillar {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        text-align: left;
+        padding: 13px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div class="app-icon-wrap">
+        <img
+          src="./herbible-icon.png"
+          alt="Her Bible app icon"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+        >
+        <span class="app-icon-fallback" style="display:none;">HB</span>
+      </div>
+      <p class="kicker">Her Bible</p>
+      <h1>A quiet Bible &amp; prayer space for women</h1>
+      <p class="lead">Daily KJV verses, morning &amp; evening prayers, 100+ reading plans, and peaceful bedtime Psalms.</p>
+    </header>
+
+    <!-- Smart OS-Detected Store Card -->
+    <section class="download-card" aria-label="Download Her Bible">
+      <p class="section-label" id="store-heading">Get the app</p>
+      <div class="store-stack" id="store-buttons">
+        <a id="btn-ios" class="btn btn-primary" href="https://apps.apple.com/app/id6782902148" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.54 2.82-1.33z"/>
+          </svg>
+          <span>Download on the App Store</span>
+        </a>
+        <a id="btn-android" class="btn btn-dark" href="https://play.google.com/store/apps/details?id=com.holy.bible.kjv.audio.prayer" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.609 1.814L13.792 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.33V3.144c0-.517.224-.998.609-1.33zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+          </svg>
+          <span>Get it on Google Play</span>
+        </a>
+      </div>
+      <p class="store-note">Free to download · Complete KJV 100% offline</p>
+    </section>
+
+    <!-- Core Highlights -->
+    <section class="pillars" aria-label="App highlights">
+      <div class="pillar">
+        <p class="pillar-num">100% Offline</p>
+        <p class="pillar-label">Complete KJV Bible</p>
+      </div>
+      <div class="pillar">
+        <p class="pillar-num">100+ Plans</p>
+        <p class="pillar-label">Peace, healing &amp; hope</p>
+      </div>
+      <div class="pillar">
+        <p class="pillar-num">Night Peace</p>
+        <p class="pillar-label">Sleep Psalms &amp; sounds</p>
+      </div>
+    </section>
+
+    <!-- Community Channels -->
+    <section class="community-block" id="community-section" aria-label="Join the community">
+      <h2 class="community-heading">Pray &amp; grow with us</h2>
+      <div class="link-list">
+
+        <a id="link-fb-group" class="link-card featured" href="#" target="_blank" rel="noopener">
+          <span class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </span>
+          <span class="link-copy">
+            <span class="link-title" style="display:block;">Private Prayer Sisterhood</span>
+            <span class="link-meta" style="display:block;">Facebook Group · Weekly prayer wall &amp; daily verses</span>
+          </span>
+          <span class="link-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a id="link-facebook" class="link-card" href="#" target="_blank" rel="noopener">
+          <span class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+            </svg>
+          </span>
+          <span class="link-copy">
+            <span class="link-title" style="display:block;">Facebook Page</span>
+            <span class="link-meta" style="display:block;">Daily Scripture, KJV word quizzes &amp; encouragement</span>
+          </span>
+          <span class="link-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a id="link-instagram" class="link-card" href="#" target="_blank" rel="noopener">
+          <span class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </span>
+          <span class="link-copy">
+            <span class="link-title" style="display:block;">Instagram · @herbibleapp</span>
+            <span class="link-meta" style="display:block;">Women of Grace stories &amp; Friday wallpapers</span>
+          </span>
+          <span class="link-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a id="link-pinterest" class="link-card featured" href="#" target="_blank" rel="noopener">
+          <span class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .9-.57 2.24-.87 3.48-.25 1.04.52 1.89 1.54 1.89 1.85 0 3.27-1.95 3.27-4.76 0-2.49-1.79-4.23-4.34-4.23-2.96 0-4.69 2.22-4.69 4.51 0 .89.34 1.85.77 2.37.08.1.1.19.07.29-.08.33-.26 1.04-.29 1.19-.05.19-.15.23-.35.14-1.31-.61-2.13-2.52-2.13-4.06 0-3.31 2.4-6.35 6.93-6.35 3.64 0 6.47 2.59 6.47 6.06 0 3.61-2.28 6.52-5.44 6.52-1.06 0-2.06-.55-2.4-1.2l-.65 2.49c-.24.91-.88 2.05-1.31 2.75.99.31 2.04.47 3.12.47 5.52 0 10-4.48 10-10S17.52 2 12 2z"/>
+            </svg>
+          </span>
+          <span class="link-copy">
+            <span class="link-title" style="display:block;">Pinterest · Free Wallpapers</span>
+            <span class="link-meta" style="display:block;">Lock-screen verses, prayers &amp; KJV study pins</span>
+          </span>
+          <span class="link-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a id="link-youtube" class="link-card" href="#" target="_blank" rel="noopener">
+          <span class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.55A3.02 3.02 0 0 0 .5 6.19 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.81 3.02 3.02 0 0 0 2.12 2.14c1.88.55 9.38.55 9.38.55s7.5 0 9.38-.55a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.81zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/>
+            </svg>
+          </span>
+          <span class="link-copy">
+            <span class="link-title" style="display:block;">YouTube · Night Sanctuary</span>
+            <span class="link-meta" style="display:block;">Bedtime Psalms, calming piano &amp; evening prayers</span>
+          </span>
+          <span class="link-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a id="link-tiktok" class="link-card" href="#" target="_blank" rel="noopener">
+          <span class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+            </svg>
+          </span>
+          <span class="link-copy">
+            <span class="link-title" style="display:block;">TikTok · @herbibleapp</span>
+            <span class="link-meta" style="display:block;">Daily KJV word gems, stories &amp; quiet prayers</span>
+          </span>
+          <span class="link-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a id="link-whatsapp" class="link-card hidden" href="#" target="_blank" rel="noopener">
+          <span class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+          </span>
+          <span class="link-copy">
+            <span class="link-title" style="display:block;">WhatsApp Daily Verse Channel</span>
+            <span class="link-meta" style="display:block;">One morning verse to save &amp; share with sisters</span>
+          </span>
+          <span class="link-arrow" aria-hidden="true">›</span>
+        </a>
+
+      </div>
+    </section>
+
+    <aside class="verse-card" aria-label="Daily Scripture">
+      <p class="verse-text">“Be still, and know that I am God.”</p>
+      <p class="verse-ref">Psalm 46:10 · KJV</p>
+    </aside>
+
+    <footer>
+      <div>
+        <a href="https://everlandapps.com/herbible-privacy.html">Privacy Policy</a>
+        <a href="https://covers.everlandapps.com/legal/support.html">Support</a>
+        <a href="mailto:support@everlandapps.com">Contact</a>
+      </div>
+      <p class="footer-brand">Everland Apps · Her Bible</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      /**
+       * ============================================================
+       *  配置区：建好账号后，把真实链接填到这里即可上线。
+       *  留空 ('') 的渠道会自动隐藏，不会出现死链。
+       * ============================================================
+       */
+      var CONFIG = {
+        appStoreUrl: 'https://apps.apple.com/app/id6782902148',
+        playStoreUrl: 'https://play.google.com/store/apps/details?id=com.holy.bible.kjv.audio.prayer',
+        channels: {
+          'link-fb-group': '',
+          'link-facebook': '',
+          'link-instagram': '',
+          'link-pinterest': 'https://www.pinterest.com/herbibleapp',
+          'link-youtube': 'https://www.youtube.com/@herbibleapp',
+          'link-tiktok': '',
+          'link-whatsapp': ''
+        }
+      };
+
+      // 1. Preserve incoming UTM params for Google Play referrer attribution
+      var params = new URLSearchParams(window.location.search);
+      var utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
+      var utmPairs = [];
+      utmKeys.forEach(function (k) {
+        var v = params.get(k);
+        if (v) utmPairs.push(k + '=' + encodeURIComponent(v));
+      });
+
+      var playUrl = CONFIG.playStoreUrl;
+      if (utmPairs.length > 0) {
+        playUrl += '&referrer=' + encodeURIComponent(utmPairs.join('&'));
+      }
+
+      var iosUrl = CONFIG.appStoreUrl;
+      var utmCampaign = params.get('utm_campaign') || params.get('utm_source');
+      if (utmCampaign) {
+        iosUrl += (iosUrl.indexOf('?') === -1 ? '?' : '&') + 'ct=' + encodeURIComponent(utmCampaign) + '&mt=8';
+      }
+
+      var btnIos = document.getElementById('btn-ios');
+      var btnAndroid = document.getElementById('btn-android');
+      var storeStack = document.getElementById('store-buttons');
+      var storeHeading = document.getElementById('store-heading');
+
+      btnIos.href = iosUrl;
+      btnAndroid.href = playUrl;
+
+      // 2. Smart platform routing: promote the visitor's native store to primary CTA
+      var ua = navigator.userAgent || '';
+      var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      var isAndroid = /Android/i.test(ua);
+
+      if (isIOS) {
+        storeHeading.textContent = 'Available for your iPhone';
+        btnIos.className = 'btn btn-primary';
+        btnAndroid.className = 'btn btn-secondary';
+      } else if (isAndroid) {
+        storeHeading.textContent = 'Available for your Android phone';
+        btnAndroid.className = 'btn btn-primary';
+        btnIos.className = 'btn btn-secondary';
+        storeStack.insertBefore(btnAndroid, btnIos);
+      } else {
+        storeHeading.textContent = 'Download on iOS or Android';
+        storeStack.classList.add('desktop-grid');
+        btnIos.className = 'btn btn-primary';
+        btnAndroid.className = 'btn btn-dark';
+      }
+
+      // 3. Wire community channel URLs & hide empty ones cleanly
+      var visibleCount = 0;
+      Object.keys(CONFIG.channels).forEach(function (id) {
+        var el = document.getElementById(id);
+        var url = (CONFIG.channels[id] || '').trim();
+        if (!el) return;
+        if (url) {
+          el.href = url;
+          el.classList.remove('hidden');
+          visibleCount += 1;
+        } else {
+          el.classList.add('hidden');
+        }
+      });
+
+      if (visibleCount === 0) {
+        document.getElementById('community-section').classList.add('hidden');
+      }
+    })();
+  </script>
+</body>
+</html>
