@@ -1,113 +1,407 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Everland Technology Limited - App开发和信息咨询服务">
-    <title>Everland Technology Limited</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Everland Apps — Her Bible: KJV Bible &amp; Prayer App for Women</title>
+  <meta name="description" content="Everland Technology Limited builds Her Bible — a quiet, offline-ready KJV Bible and prayer companion for women with daily devotionals, 100+ reading plans, and Night Sanctuary sleep Psalms.">
+  <meta name="theme-color" content="#FBF7F6">
+  <link rel="canonical" href="https://everlandapps.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Her Bible — Quiet KJV Bible &amp; Prayer App for Women | Everland Apps">
+  <meta property="og:description" content="Complete offline KJV Bible, morning &amp; evening prayers, 100+ women's reading plans, KJV word studies, and Night Sanctuary bedtime Psalms.">
+  <meta property="og:url" content="https://everlandapps.com/">
+  <meta property="og:image" content="https://everlandapps.com/links/og-herbible.png">
+  <link rel="icon" type="image/png" href="/links/herbible-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Lora:wght@600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Her Bible: KJV Bible & Prayer",
+    "operatingSystem": "iOS, Android",
+    "applicationCategory": "BooksAndReferenceApplication",
+    "url": "https://everlandapps.com/links/",
+    "downloadUrl": [
+      "https://apps.apple.com/app/id6782902148",
+      "https://play.google.com/store/apps/details?id=com.holy.bible.kjv.audio.prayer"
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Everland Technology Limited",
+      "url": "https://everlandapps.com/"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #FBF7F6;
+      --white: #FFFFFF;
+      --warm: #F2EAE8;
+      --dark: #1C1924;
+      --ink: #1E1B2E;
+      --sub: rgba(30, 27, 46, 0.62);
+      --rose: #E63F69;
+      --rose-hover: #D3325B;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-style: normal; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 22px; }
+
+    /* Nav */
+    header { padding: 22px 0; }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.14em;
+      color: var(--ink);
+    }
+    .brand img { width: 32px; height: 32px; border-radius: 8px; display: block; }
+    .nav-links { display: flex; gap: 22px; flex-wrap: wrap; font-size: 15px; font-weight: 700; color: var(--sub); }
+    .nav-links a:hover { color: var(--rose); }
+
+    /* Hero */
+    .hero {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 46px 40px;
+      margin: 10px 0 32px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .kicker {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--rose);
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-family: "Lora", Georgia, serif;
+      font-weight: 600;
+      font-size: 40px;
+      line-height: 1.16;
+      margin-bottom: 16px;
+      color: var(--ink);
+    }
+    .hero p.lead {
+      font-size: 18px;
+      line-height: 1.55;
+      color: var(--sub);
+      margin-bottom: 26px;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 52px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      transition: background-color 150ms ease;
+    }
+    .btn-rose { background: var(--rose); color: #FFFFFF; }
+    .btn-rose:hover { background: var(--rose-hover); }
+    .btn-dark { background: var(--dark); color: #FFFFFF; }
+    .btn-dark:hover { background: #2B2736; }
+    .btn-warm { background: var(--warm); color: var(--ink); }
+    .btn-warm:hover { background: #E7DCDA; }
+    .meta-note { font-size: 14px; color: var(--sub); }
+
+    .hero-panel {
+      background: var(--dark);
+      color: #FFFFFF;
+      border-radius: 14px;
+      padding: 30px 26px;
+    }
+    .hero-panel .eyebrow {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #F9A8C9;
+      margin-bottom: 14px;
+    }
+    .hero-panel blockquote {
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: 24px;
+      line-height: 1.42;
+      margin-bottom: 14px;
+    }
+    .hero-panel .ref {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.10em;
+      color: rgba(255, 255, 255, 0.65);
+      margin-bottom: 22px;
+    }
+    .hero-panel .mini-link {
+      display: inline-block;
+      font-size: 15px;
+      font-weight: 700;
+      color: #F9A8C9;
+    }
+
+    /* Free Scripture Resources (SEO Hub) */
+    .section { margin: 38px 0; }
+    .section-title {
+      font-family: "Lora", Georgia, serif;
+      font-weight: 600;
+      font-size: 26px;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+    .section-sub { font-size: 16px; color: var(--sub); margin-bottom: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: background-color 150ms ease;
+    }
+    .card:hover { background: var(--warm); }
+    .card-tag {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: var(--rose);
+      margin-bottom: 10px;
+    }
+    .card h3 {
+      font-family: "Lora", Georgia, serif;
+      font-weight: 600;
+      font-size: 21px;
+      line-height: 1.28;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+    .card p { font-size: 15px; color: var(--sub); margin-bottom: 18px; }
+    .card-go { font-size: 15px; font-weight: 700; color: var(--rose); }
+
+    /* Channels strip */
+    .channels {
+      background: var(--warm);
+      border-radius: 14px;
+      padding: 26px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .channels h3 {
+      font-family: "Lora", Georgia, serif;
+      font-weight: 600;
+      font-size: 21px;
+      margin-bottom: 4px;
+    }
+    .channels p { font-size: 15px; color: var(--sub); }
+    .channel-pills { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    /* Company / Corporate Info (Preserved for Apple/Google/AdMob verification) */
+    .company {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 32px 30px;
+      margin: 40px 0 28px;
+    }
+    .company h2 {
+      font-family: "Lora", Georgia, serif;
+      font-weight: 600;
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+    .company p { font-size: 15px; color: var(--sub); margin-bottom: 16px; }
+    .company-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .company-box {
+      background: var(--bg);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .company-box h4 { font-size: 14px; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+    .company-box p, .company-box a { font-size: 14px; color: var(--sub); line-height: 1.5; }
+    .company-box a { color: var(--rose); font-weight: 700; }
+
+    footer {
+      padding: 20px 0 54px;
+      text-align: center;
+      font-size: 14px;
+      color: var(--sub);
+    }
+    .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 18px; margin-bottom: 12px; }
+    .footer-links a:hover { color: var(--rose); }
+
+    @media (max-width: 780px) {
+      .hero { grid-template-columns: 1fr; padding: 30px 22px; }
+      .hero h1 { font-size: 32px; }
+      .grid-3, .company-grid { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="logo">EVERLAND</div>
-            <ul class="nav-links">
-                <li><a href="#services">服务</a></li>
-                <li><a href="#about">关于</a></li>
-                <li><a href="#contact">联系</a></li>
-            </ul>
-        </div>
-    </nav>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/">
+        <img src="/links/herbible-icon.png" alt="Her Bible">
+        <span>EVERLAND APPS</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/links/">Get Her Bible</a>
+        <a href="/psalms-for-sleep">Psalms for Sleep</a>
+        <a href="/free-bible-wallpapers">Free Wallpapers</a>
+        <a href="/kjv-false-friends">KJV Word Guide</a>
+        <a href="#company">About</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Hero Section -->
+  <main class="wrap">
+    <!-- Flagship Product Hero -->
     <section class="hero">
-        <div class="container">
-            <h1>Everland Technology Limited</h1>
-            <p class="subtitle">创新科技解决方案提供商</p>
-            <p class="description">专业的App开发和信息咨询服务</p>
+      <div>
+        <p class="kicker">Featured App · Her Bible</p>
+        <h1>A quiet KJV Bible &amp; prayer space for women</h1>
+        <p class="lead">Daily KJV Scripture 100% offline, gentle morning and evening prayers, 100+ women’s Bible reading plans, KJV word studies, and Night Sanctuary bedtime Psalms.</p>
+        <div class="cta-row">
+          <a class="btn btn-rose" href="https://apps.apple.com/app/id6782902148" rel="noopener">Download on App Store</a>
+          <a class="btn btn-dark" href="https://play.google.com/store/apps/details?id=com.holy.bible.kjv.audio.prayer" rel="noopener">Get it on Google Play</a>
+          <a class="btn btn-warm" href="/links/">All Links &amp; Channels</a>
         </div>
+        <p class="meta-note">Free to download · Complete KJV 100% offline · iOS &amp; Android</p>
+      </div>
+
+      <aside class="hero-panel">
+        <p class="eyebrow">NIGHT SANCTUARY</p>
+        <blockquote>“I will both lay me down in peace, and sleep: for thou, Lord, only makest me dwell in safety.”</blockquote>
+        <p class="ref">PSALM 4:8 · KJV</p>
+        <a class="mini-link" href="/psalms-for-sleep">Read 9 Bedtime Psalms for Deep Sleep →</a>
+      </aside>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2>关于我们</h2>
-            <p>Everland Technology Limited 是一家致力于为企业提供高质量App开发和信息咨询服务的科技公司。我们拥有经验丰富的技术团队和咨询专家，致力于帮助客户实现数字化转型和业务创新。</p>
-            <p>我们的使命是通过先进的技术和专业的服务，为客户创造可持续的商业价值。无论是移动应用开发、系统集成还是战略咨询，我们都提供定制化的解决方案。</p>
-        </div>
+    <!-- Free Evergreen SEO Resource Hub -->
+    <section class="section" aria-label="Free Scripture resources">
+      <h2 class="section-title">Free Scripture &amp; Prayer Resources</h2>
+      <p class="section-sub">Explore curated KJV Bible study guides, lock-screen wallpapers, and bedtime Psalms from the Her Bible team.</p>
+      <div class="grid-3">
+        <a class="card" href="/psalms-for-sleep">
+          <div>
+            <p class="card-tag">Night Peace</p>
+            <h3>Best Psalms for Deep Sleep (KJV)</h3>
+            <p>Read Psalm 91, Psalm 23, Psalm 4, Psalm 46, and Psalm 121 to quiet anxious nights and rest in God’s care.</p>
+          </div>
+          <span class="card-go">Read Bedtime Psalms →</span>
+        </a>
+
+        <a class="card" href="/free-bible-wallpapers">
+          <div>
+            <p class="card-tag">Phone Lock Screens</p>
+            <h3>Free Bible Verse Wallpapers</h3>
+            <p>Minimalist KJV Scripture lock-screen wallpapers sized cleanly for iPhone and Android clocks. Save in one tap.</p>
+          </div>
+          <span class="card-go">Get Free Wallpapers →</span>
+        </a>
+
+        <a class="card" href="/kjv-false-friends">
+          <div>
+            <p class="card-tag">KJV Study Guide</p>
+            <h3>KJV Words That Changed Meaning</h3>
+            <p>What did “comfort” in Psalm 23:4 or “suffer” in Matthew 19:14 actually mean in 1611? Test yourself on 5 classic verses.</p>
+          </div>
+          <span class="card-go">Take the 1-Min Quiz →</span>
+        </a>
+      </div>
     </section>
 
-    <!-- Services Section -->
-    <section id="services" class="services">
-        <div class="container">
-            <h2>我们的服务</h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <h3>App 开发</h3>
-                    <p>提供iOS、Android和跨平台应用开发服务，从概念设计到上线部署的全流程解决方案。</p>
-                    <ul class="service-list">
-                        <li>原生App开发</li>
-                        <li>跨平台开发</li>
-                        <li>Web应用开发</li>
-                        <li>应用维护支持</li>
-                    </ul>
-                </div>
-                <div class="service-card">
-                    <h3>信息咨询</h3>
-                    <p>为企业提供数字化转型、技术架构和业务流程优化等专业咨询服务。</p>
-                    <ul class="service-list">
-                        <li>数字化转型咨询</li>
-                        <li>技术架构评估</li>
-                        <li>系统集成方案</li>
-                        <li>技术培训服务</li>
-                    </ul>
-                </div>
-                <div class="service-card">
-                    <h3>定制解决方案</h3>
-                    <p>根据客户特定需求，提供高度定制化的技术解决方案和创新服务。</p>
-                    <ul class="service-list">
-                        <li>业务流程自动化</li>
-                        <li>数据分析平台</li>
-                        <li>企业信息系统</li>
-                        <li>云计算解决方案</li>
-                    </ul>
-                </div>
-            </div>
+    <!-- Official Channels -->
+    <section class="section">
+      <div class="channels">
+        <div>
+          <h3>Follow Her Bible</h3>
+          <p>Weekly lock-screen wallpapers on Pinterest and calming Bedtime Psalms on YouTube.</p>
         </div>
+        <div class="channel-pills">
+          <a class="btn btn-rose" href="https://www.pinterest.com/herbibleapp/" target="_blank" rel="noopener">Pinterest · @herbibleapp</a>
+          <a class="btn btn-dark" href="https://www.youtube.com/@herbibleapp" target="_blank" rel="noopener">YouTube · @herbibleapp</a>
+          <a class="btn btn-warm" href="/links/">Quick Download Hub</a>
+        </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2>联系我们</h2>
-            <div class="contact-info">
-                <div class="contact-item">
-                    <h3>邮箱</h3>
-                    <p><a href="mailto:admin@everlandapps.com">admin@everlandapps.com</a></p>
-                </div>
-                <div class="contact-item">
-                    <h3>地址</h3>
-                    <p>UNIT 1022A, BEVERLEY COMM CENTRE<br>
-                    87-105 CHATHAM RD SOUTH<br>
-                    TSIM SHA TSUI<br>
-                    HONG KONG</p>
-                </div>
-            </div>
+    <!-- Corporate & Support Info (Everland Technology Limited) -->
+    <section id="company" class="company" aria-label="About Everland Technology Limited">
+      <h2>Everland Technology Limited</h2>
+      <p>Everland Technology Limited is a mobile app studio focused on thoughtful, calm digital products including <strong>Her Bible</strong> (iOS &amp; Android). 我们专注于移动应用研发与信息咨询服务，致力于打造长期可靠、体验纯净的移动端产品。</p>
+      <div class="company-grid">
+        <div class="company-box">
+          <h4>Her Bible Support</h4>
+          <p><a href="mailto:support@everlandapps.com">support@everlandapps.com</a><br>General inquiries: <a href="mailto:admin@everlandapps.com">admin@everlandapps.com</a></p>
         </div>
+        <div class="company-box">
+          <h4>Company Address</h4>
+          <p>UNIT 1022A, BEVERLEY COMM CENTRE<br>87-105 CHATHAM RD SOUTH<br>TSIM SHA TSUI, HONG KONG</p>
+        </div>
+        <div class="company-box">
+          <h4>Legal &amp; Account</h4>
+          <p>
+            <a href="/herbible-privacy.html">Her Bible Privacy Policy</a><br>
+            <a href="/herbible-terms.html">Her Bible Terms</a><br>
+            <a href="/herbible-delete-account.html">Account Deletion</a>
+          </p>
+        </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Everland Technology Limited. All rights reserved.</p>
-            <div class="footer-links">
-                <a href="terms.html">服务条款</a>
-                <a href="privacy.html">隐私政策</a>
-                <a href="refund.html">退款政策</a>
-                <a href="#contact">联系我们</a>
-            </div>
-        </div>
-    </footer>
+  <footer class="wrap">
+    <div class="footer-links">
+      <a href="/links/">Download Her Bible</a>
+      <a href="/psalms-for-sleep">Psalms for Sleep</a>
+      <a href="/free-bible-wallpapers">Free Wallpapers</a>
+      <a href="/kjv-false-friends">KJV Word Guide</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/refund.html">Refund</a>
+    </div>
+    <p>&copy; 2026 Everland Technology Limited. All rights reserved.</p>
+  </footer>
 </body>
 </html>

@@ -4,6 +4,18 @@
   "framework": null,
   "rewrites": [
     {
+      "source": "/psalms-for-sleep",
+      "destination": "/psalms-for-sleep.html"
+    },
+    {
+      "source": "/free-bible-wallpapers",
+      "destination": "/free-bible-wallpapers.html"
+    },
+    {
+      "source": "/kjv-false-friends",
+      "destination": "/kjv-false-friends.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/$1"
     }

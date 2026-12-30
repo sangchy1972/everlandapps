@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://everlandapps.com/sitemap.xml
